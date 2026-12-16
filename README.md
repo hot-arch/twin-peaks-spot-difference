@@ -1,5 +1,11 @@
 # Twin Peaks — Spot the Difference
 
+[![make.fun](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/hot-arch/twin-peaks-spot-difference/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/hot-arch/twin-peaks-spot-difference/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400)
+
+Built for the [make.fun](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400) spot-the-difference bounty.
+
 A complete, original spot-the-difference game that runs fully offline.
 All artwork is hand-drawn inline SVG generated in code — no images, no
 fonts, no CDN, no network requests of any kind.
