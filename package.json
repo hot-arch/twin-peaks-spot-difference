@@ -1,0 +1,1 @@
+{"description":"Twin Peaks — an offline spot-the-difference game with three hand-drawn SVG scenes, 7 differences each.","engines":{"node":">=22.18"},"name":"twin-peaks-spot-the-difference","private":true,"scripts":{"build":"node main.ts","test":"node validate.js"},"type":"module","version":"1.0.0"}
